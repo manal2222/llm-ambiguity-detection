@@ -1,0 +1,7 @@
+id,name,description
+C1,Misleading surface cues,"The annotated word or structure looks ambiguous, but its meaning or grammar allows only one reading; the models propose readings that do not hold."
+C2,Context-resolved ambiguity,"The annotated word is vague by itself, but nearby context resolves it (a number, comparison, event, example, or cited document), and the models ignore that context."
+C3,Ambiguity elsewhere,"The annotated construct is clear, but the models react to another vague or ambiguous part of the requirement."
+C4,Dominant reading,"The annotated construct has more than one valid reading, but one reading is more natural or common, and the models select it without considering the others."
+C5,Masked by clear surroundings,"The annotated construct is ambiguous, but clear parts around it (numbers, conditions, named items) make the whole requirement look unambiguous."
+C6,Underspecification mistaken for ambiguity,"The requirement has one reading but omits details (e.g., TBD, criteria, or methods), and the models treat the missing details as ambiguity."
