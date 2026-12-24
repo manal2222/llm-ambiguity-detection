@@ -1,0 +1,6 @@
+data/raw/*
+!data/raw/.gitkeep
+data/prepared/
+data/splits/*.xlsx
+experiments/outputs/
+__pycache__/
