@@ -1,0 +1,8 @@
+ID,Category,FN,FP,Total
+C1,Misleading surface cues,0,1,1
+C2,Context-resolved ambiguity,0,4,4
+C3,Ambiguity elsewhere,0,4,4
+C4,Dominant reading,4,0,4
+C5,Masked by clear surroundings,0,0,0
+C6,Underspecification mistaken for ambiguity,0,5,5
+Total,,4,14,18

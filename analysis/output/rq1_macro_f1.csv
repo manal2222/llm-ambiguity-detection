@@ -1,0 +1,126 @@
+llm,strategy,dataset,macro_f1,ci_low,ci_high,ci_width
+Claude Sonnet 5,ZeroShot,CA,49.5,41.6,57.4,15.8
+Claude Sonnet 5,ZeroShot,PAA,53.1,45.8,60.1,14.3
+Claude Sonnet 5,ZeroShot,ReqEval,64.2,52.6,74.8,22.2
+Claude Sonnet 5,ZeroShot,DAMIR,68.1,45.5,86.3,40.9
+Claude Sonnet 5,ZeroShot,QuRE,62.2,55.3,68.7,13.4
+Claude Sonnet 5,FewShot,CA,51.2,43.2,59.1,15.9
+Claude Sonnet 5,FewShot,PAA,57.3,50.1,64.2,14.1
+Claude Sonnet 5,FewShot,ReqEval,64.2,52.6,75.1,22.5
+Claude Sonnet 5,FewShot,DAMIR,58.1,35.3,79.0,43.8
+Claude Sonnet 5,FewShot,QuRE,64.6,57.8,71.1,13.3
+Claude Sonnet 5,CoT,CA,50.8,42.8,58.7,15.9
+Claude Sonnet 5,CoT,PAA,54.8,47.7,61.8,14.1
+Claude Sonnet 5,CoT,ReqEval,68.5,57.1,78.6,21.5
+Claude Sonnet 5,CoT,DAMIR,68.1,45.0,86.3,41.3
+Claude Sonnet 5,CoT,QuRE,58.7,51.7,65.5,13.8
+Claude Sonnet 5,SelfRefine,CA,46.7,38.7,54.5,15.8
+Claude Sonnet 5,SelfRefine,PAA,54.2,46.8,61.2,14.4
+Claude Sonnet 5,SelfRefine,ReqEval,51.0,38.8,62.6,23.8
+Claude Sonnet 5,SelfRefine,DAMIR,79.0,57.5,94.9,37.4
+Claude Sonnet 5,SelfRefine,QuRE,56.2,49.2,63.2,14.0
+Claude Sonnet 5,RichContext,CA,50.4,42.7,58.4,15.7
+Claude Sonnet 5,RichContext,PAA,55.9,48.8,62.8,14.0
+Claude Sonnet 5,RichContext,ReqEval,64.2,52.4,74.5,22.2
+Claude Sonnet 5,RichContext,DAMIR,54.2,31.7,74.7,43.0
+Claude Sonnet 5,RichContext,QuRE,67.9,61.2,74.2,13.0
+GPT-5.4 nano,ZeroShot,CA,36.4,29.4,43.5,14.0
+GPT-5.4 nano,ZeroShot,PAA,56.3,48.9,63.3,14.4
+GPT-5.4 nano,ZeroShot,ReqEval,44.9,33.4,56.0,22.6
+GPT-5.4 nano,ZeroShot,DAMIR,36.4,17.5,54.5,37.0
+GPT-5.4 nano,ZeroShot,QuRE,48.2,41.5,54.9,13.5
+GPT-5.4 nano,FewShot,CA,43.2,35.2,50.9,15.7
+GPT-5.4 nano,FewShot,PAA,47.3,40.1,54.5,14.4
+GPT-5.4 nano,FewShot,ReqEval,46.9,35.2,58.4,23.1
+GPT-5.4 nano,FewShot,DAMIR,49.1,27.3,68.6,41.3
+GPT-5.4 nano,FewShot,QuRE,60.3,53.4,66.9,13.4
+GPT-5.4 nano,CoT,CA,37.3,30.2,44.5,14.3
+GPT-5.4 nano,CoT,PAA,50.3,43.0,57.4,14.4
+GPT-5.4 nano,CoT,ReqEval,46.9,35.2,58.3,23.1
+GPT-5.4 nano,CoT,DAMIR,50.9,29.0,71.8,42.8
+GPT-5.4 nano,CoT,QuRE,48.6,41.8,55.4,13.6
+GPT-5.4 nano,SelfRefine,CA,31.1,25.7,36.7,11.0
+GPT-5.4 nano,SelfRefine,PAA,42.0,35.5,48.6,13.1
+GPT-5.4 nano,SelfRefine,ReqEval,33.7,25.3,43.1,17.7
+GPT-5.4 nano,SelfRefine,DAMIR,57.6,35.3,79.0,43.8
+GPT-5.4 nano,SelfRefine,QuRE,49.8,42.8,56.7,13.9
+GPT-5.4 nano,RichContext,CA,46.5,38.4,54.4,16.0
+GPT-5.4 nano,RichContext,PAA,48.3,41.0,55.4,14.4
+GPT-5.4 nano,RichContext,ReqEval,40.8,29.6,51.7,22.0
+GPT-5.4 nano,RichContext,DAMIR,62.4,39.8,81.7,41.9
+GPT-5.4 nano,RichContext,QuRE,55.8,49.1,62.3,13.3
+Llama-3-8B-Instruct,ZeroShot,CA,45.3,37.2,53.0,15.8
+Llama-3-8B-Instruct,ZeroShot,PAA,50.4,43.2,57.4,14.2
+Llama-3-8B-Instruct,ZeroShot,ReqEval,57.0,45.0,68.3,23.3
+Llama-3-8B-Instruct,ZeroShot,DAMIR,49.9,27.3,70.5,43.3
+Llama-3-8B-Instruct,ZeroShot,QuRE,54.2,47.2,60.8,13.6
+Llama-3-8B-Instruct,FewShot,CA,48.5,40.3,56.3,16.0
+Llama-3-8B-Instruct,FewShot,PAA,53.2,45.9,60.1,14.2
+Llama-3-8B-Instruct,FewShot,ReqEval,56.8,44.9,68.1,23.2
+Llama-3-8B-Instruct,FewShot,DAMIR,47.3,26.7,67.6,40.9
+Llama-3-8B-Instruct,FewShot,QuRE,57.6,50.7,64.2,13.6
+Llama-3-8B-Instruct,CoT,CA,35.4,28.4,42.5,14.1
+Llama-3-8B-Instruct,CoT,PAA,36.2,31.1,41.6,10.5
+Llama-3-8B-Instruct,CoT,ReqEval,41.9,30.7,53.4,22.8
+Llama-3-8B-Instruct,CoT,DAMIR,44.4,24.8,64.6,39.8
+Llama-3-8B-Instruct,CoT,QuRE,53.9,46.9,60.7,13.8
+Llama-3-8B-Instruct,SelfRefine,CA,52.0,43.8,59.9,16.2
+Llama-3-8B-Instruct,SelfRefine,PAA,49.4,42.1,56.4,14.3
+Llama-3-8B-Instruct,SelfRefine,ReqEval,57.0,45.0,68.5,23.5
+Llama-3-8B-Instruct,SelfRefine,DAMIR,49.9,27.3,70.5,43.3
+Llama-3-8B-Instruct,SelfRefine,QuRE,52.8,45.7,59.3,13.6
+Llama-3-8B-Instruct,RichContext,CA,44.0,36.0,51.9,15.9
+Llama-3-8B-Instruct,RichContext,PAA,44.8,37.8,51.6,13.8
+Llama-3-8B-Instruct,RichContext,ReqEval,49.4,37.5,61.0,23.5
+Llama-3-8B-Instruct,RichContext,DAMIR,60.7,37.1,81.2,44.1
+Llama-3-8B-Instruct,RichContext,QuRE,59.6,52.7,66.4,13.7
+Qwen3-8B,ZeroShot,CA,47.4,39.3,55.2,15.9
+Qwen3-8B,ZeroShot,PAA,50.3,43.0,57.5,14.5
+Qwen3-8B,ZeroShot,ReqEval,51.1,38.7,62.6,23.8
+Qwen3-8B,ZeroShot,DAMIR,40.8,21.3,61.8,40.5
+Qwen3-8B,ZeroShot,QuRE,50.2,43.2,57.0,13.8
+Qwen3-8B,FewShot,CA,53.0,44.9,61.0,16.1
+Qwen3-8B,FewShot,PAA,50.0,42.5,57.2,14.7
+Qwen3-8B,FewShot,ReqEval,63.7,51.7,74.2,22.5
+Qwen3-8B,FewShot,DAMIR,53.0,31.2,72.5,41.2
+Qwen3-8B,FewShot,QuRE,58.3,51.2,65.0,13.8
+Qwen3-8B,CoT,CA,41.4,33.6,49.3,15.7
+Qwen3-8B,CoT,PAA,52.6,45.2,59.7,14.5
+Qwen3-8B,CoT,ReqEval,50.8,38.6,62.1,23.5
+Qwen3-8B,CoT,DAMIR,41.1,21.4,60.7,39.3
+Qwen3-8B,CoT,QuRE,50.2,43.3,57.1,13.8
+Qwen3-8B,SelfRefine,CA,39.8,31.9,47.4,15.5
+Qwen3-8B,SelfRefine,PAA,46.2,38.9,53.2,14.2
+Qwen3-8B,SelfRefine,ReqEval,51.2,38.8,62.6,23.8
+Qwen3-8B,SelfRefine,DAMIR,61.8,37.1,81.8,44.7
+Qwen3-8B,SelfRefine,QuRE,51.2,44.2,57.8,13.6
+Qwen3-8B,RichContext,CA,54.0,45.5,61.8,16.3
+Qwen3-8B,RichContext,PAA,46.1,38.6,53.1,14.5
+Qwen3-8B,RichContext,ReqEval,59.5,47.5,70.8,23.3
+Qwen3-8B,RichContext,DAMIR,49.9,27.3,70.5,43.3
+Qwen3-8B,RichContext,QuRE,67.1,60.2,73.9,13.8
+Phi-4-mini-instruct,ZeroShot,CA,50.3,42.2,58.1,16.0
+Phi-4-mini-instruct,ZeroShot,PAA,48.7,41.7,55.8,14.1
+Phi-4-mini-instruct,ZeroShot,ReqEval,57.9,45.7,69.2,23.6
+Phi-4-mini-instruct,ZeroShot,DAMIR,58.3,35.8,77.2,41.4
+Phi-4-mini-instruct,ZeroShot,QuRE,37.9,31.4,44.4,12.9
+Phi-4-mini-instruct,FewShot,CA,53.9,45.9,61.6,15.8
+Phi-4-mini-instruct,FewShot,PAA,42.8,36.2,49.6,13.3
+Phi-4-mini-instruct,FewShot,ReqEval,54.1,41.9,65.3,23.4
+Phi-4-mini-instruct,FewShot,DAMIR,49.9,27.3,68.6,41.3
+Phi-4-mini-instruct,FewShot,QuRE,54.3,47.3,61.2,13.9
+Phi-4-mini-instruct,CoT,CA,49.7,41.6,57.4,15.8
+Phi-4-mini-instruct,CoT,PAA,49.8,42.5,56.9,14.5
+Phi-4-mini-instruct,CoT,ReqEval,58.4,46.4,69.8,23.4
+Phi-4-mini-instruct,CoT,DAMIR,67.6,45.5,86.1,40.7
+Phi-4-mini-instruct,CoT,QuRE,42.3,35.5,48.9,13.4
+Phi-4-mini-instruct,SelfRefine,CA,41.7,33.8,49.6,15.7
+Phi-4-mini-instruct,SelfRefine,PAA,53.2,45.9,60.3,14.3
+Phi-4-mini-instruct,SelfRefine,ReqEval,38.8,27.9,49.3,21.3
+Phi-4-mini-instruct,SelfRefine,DAMIR,38.9,31.2,45.0,13.8
+Phi-4-mini-instruct,SelfRefine,QuRE,39.1,32.5,45.7,13.2
+Phi-4-mini-instruct,RichContext,CA,51.5,43.5,59.3,15.8
+Phi-4-mini-instruct,RichContext,PAA,49.4,41.9,56.4,14.5
+Phi-4-mini-instruct,RichContext,ReqEval,54.5,42.2,66.2,24.0
+Phi-4-mini-instruct,RichContext,DAMIR,41.1,21.4,61.2,39.7
+Phi-4-mini-instruct,RichContext,QuRE,41.7,35.1,48.5,13.4

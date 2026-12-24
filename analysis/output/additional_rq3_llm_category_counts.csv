@@ -1,0 +1,7 @@
+primary_category,error_type,CA,PAA,ReqEval,DAMIR,QuRE,Total
+C1,FP,21,36,5,5,9,76
+C2,FP,0,0,0,0,40,40
+C3,FP,7,17,1,0,28,53
+C4,FN,49,42,28,3,0,122
+C5,FN,22,6,4,0,7,39
+C6,FP,1,0,0,0,18,19

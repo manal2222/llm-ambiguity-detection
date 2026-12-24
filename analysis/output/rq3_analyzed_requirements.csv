@@ -1,0 +1,350 @@
+case_id,dataset,id,reference_label,error_type,level_i_llms,level_ii_strategies,all_25_wrong,n_correct_of_25
+CA-0002,CA,2,Ambiguous,FN,GPT-5.4 nano,,False,7
+CA-0013,CA,13,Unambiguous,FP,Claude Sonnet 5,,False,20
+CA-0019,CA,19,Ambiguous,FN,Qwen3-8B,,False,12
+CA-0028,CA,28,Ambiguous,FN,GPT-5.4 nano,ZeroShot;CoT;SelfRefine,False,4
+CA-0029,CA,29,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,CoT;SelfRefine,False,4
+CA-0030,CA,30,Unambiguous,FP,Claude Sonnet 5,,False,20
+CA-0037,CA,37,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,RichContext,False,6
+CA-0059,CA,59,Unambiguous,FP,Claude Sonnet 5,,False,19
+CA-0060,CA,60,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,,False,9
+CA-0077,CA,77,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,SelfRefine,False,5
+CA-0078,CA,78,Ambiguous,FN,GPT-5.4 nano,,False,14
+CA-0079,CA,79,Ambiguous,FN,Phi-4-mini-instruct,,False,10
+CA-0083,CA,83,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B,,False,7
+CA-0085,CA,85,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot,False,4
+CA-0089,CA,89,Unambiguous,FP,Claude Sonnet 5,,False,12
+CA-0109,CA,109,Unambiguous,FP,,RichContext,False,13
+CA-0115,CA,115,Unambiguous,FP,,RichContext,False,11
+CA-0119,CA,119,Ambiguous,FN,Llama-3-8B-Instruct,FewShot;CoT,False,8
+CA-0140,CA,140,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,,False,9
+CA-0141,CA,141,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,FewShot,False,4
+CA-0153,CA,153,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,SelfRefine,False,6
+CA-0163,CA,163,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,,False,10
+CA-0191,CA,191,Ambiguous,FN,GPT-5.4 nano,,False,15
+CA-0216,CA,216,Unambiguous,FP,Phi-4-mini-instruct,,False,14
+CA-0222,CA,222,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,,False,5
+CA-0247,CA,247,Unambiguous,FP,Llama-3-8B-Instruct,,False,14
+CA-0252,CA,252,Unambiguous,FP,Phi-4-mini-instruct,FewShot;RichContext,False,8
+CA-0256,CA,256,Unambiguous,FP,Llama-3-8B-Instruct,ZeroShot;CoT;RichContext,False,5
+CA-0257,CA,257,Unambiguous,FP,Claude Sonnet 5,FewShot;RichContext,False,6
+CA-0269,CA,269,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+CA-0277,CA,277,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,SelfRefine,False,4
+CA-0281,CA,281,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,,False,10
+CA-0290,CA,290,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,SelfRefine,False,8
+CA-0316,CA,316,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,FewShot;CoT;SelfRefine,False,3
+CA-0317,CA,317,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,,False,9
+CA-0319,CA,319,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,CoT,False,8
+CA-0322,CA,322,Ambiguous,FN,GPT-5.4 nano,,False,16
+CA-0323,CA,323,Ambiguous,FN,GPT-5.4 nano,FewShot,False,6
+CA-0342,CA,342,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,,False,8
+CA-0345,CA,345,Unambiguous,FP,Claude Sonnet 5,,False,19
+CA-0347,CA,347,Ambiguous,FN,Qwen3-8B,,False,12
+CA-0350,CA,350,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,ZeroShot;CoT,False,4
+CA-0360,CA,360,Ambiguous,FN,GPT-5.4 nano,,False,7
+CA-0362,CA,362,Ambiguous,FN,GPT-5.4 nano,,False,8
+CA-0365,CA,365,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,SelfRefine,False,4
+CA-0385,CA,385,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,FewShot,False,8
+CA-0386,CA,386,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,SelfRefine,False,4
+CA-0396,CA,396,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,,False,11
+CA-0400,CA,400,Ambiguous,FN,GPT-5.4 nano,,False,17
+CA-0409,CA,409,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,SelfRefine,False,6
+CA-0411,CA,411,Ambiguous,FN,Qwen3-8B,,False,11
+CA-0416,CA,416,Ambiguous,FN,Phi-4-mini-instruct,,False,10
+CA-0418,CA,418,Ambiguous,FN,GPT-5.4 nano,,False,9
+CA-0425,CA,425,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;RichContext,False,1
+CA-0433,CA,433,Ambiguous,FN,Llama-3-8B-Instruct,,False,10
+CA-0434,CA,434,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+CA-0439,CA,439,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,FewShot;SelfRefine,False,4
+CA-0449,CA,449,Unambiguous,FP,Phi-4-mini-instruct,,False,16
+CA-0467,CA,467,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+CA-0469,CA,469,Unambiguous,FP,Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,8
+CA-0471,CA,471,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,ZeroShot;CoT;RichContext,False,3
+CA-0475,CA,475,Ambiguous,FN,GPT-5.4 nano,,False,15
+CA-0477,CA,477,Ambiguous,FN,GPT-5.4 nano,,False,13
+CA-0487,CA,487,Ambiguous,FN,Claude Sonnet 5,,False,16
+CA-0490,CA,490,Ambiguous,FN,GPT-5.4 nano,,False,12
+CA-0494,CA,494,Unambiguous,FP,Phi-4-mini-instruct,RichContext,False,10
+CA-0497,CA,497,Ambiguous,FN,GPT-5.4 nano,,False,13
+CA-0504,CA,504,Ambiguous,FN,GPT-5.4 nano,FewShot,False,8
+CA-0513,CA,513,Ambiguous,FN,Llama-3-8B-Instruct,SelfRefine,False,9
+CA-0523,CA,523,Unambiguous,FP,Claude Sonnet 5;Llama-3-8B-Instruct,,False,7
+CA-0541,CA,541,Unambiguous,FP,Claude Sonnet 5;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,FewShot;CoT;RichContext,False,2
+CA-0548,CA,548,Ambiguous,FN,,SelfRefine,False,8
+CA-0565,CA,565,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,FewShot,False,4
+CA-0576,CA,576,Ambiguous,FN,Qwen3-8B,,False,11
+CA-0581,CA,581,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,CoT;SelfRefine,False,5
+CA-0600,CA,600,Unambiguous,FP,Claude Sonnet 5,,False,16
+CA-0601,CA,601,Unambiguous,FP,Claude Sonnet 5,,False,13
+CA-0604,CA,604,Ambiguous,FN,Claude Sonnet 5,,False,8
+CA-0608,CA,608,Ambiguous,FN,GPT-5.4 nano,CoT,False,6
+CA-0613,CA,613,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,SelfRefine,False,4
+CA-0614,CA,614,Unambiguous,FP,Phi-4-mini-instruct,,False,13
+CA-0617,CA,617,Unambiguous,FP,Claude Sonnet 5,,False,13
+CA-0629,CA,629,Unambiguous,FP,Phi-4-mini-instruct,,False,14
+CA-0630,CA,630,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,RichContext,False,5
+CA-0647,CA,647,Ambiguous,FN,Llama-3-8B-Instruct,,False,11
+CA-0650,CA,650,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,SelfRefine,False,5
+CA-0652,CA,652,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,FewShot,False,5
+CA-0688,CA,688,Ambiguous,FN,GPT-5.4 nano,,False,12
+CA-0692,CA,692,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B,,False,9
+CA-0695,CA,695,Unambiguous,FP,Claude Sonnet 5;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,FewShot;CoT;RichContext,False,2
+CA-0705,CA,705,Unambiguous,FP,Phi-4-mini-instruct,ZeroShot,False,5
+CA-0711,CA,711,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct,ZeroShot;CoT;SelfRefine,False,3
+CA-0714,CA,714,Ambiguous,FN,Llama-3-8B-Instruct,CoT,False,10
+CA-0733,CA,733,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,SelfRefine,False,6
+CA-0742,CA,742,Ambiguous,FN,GPT-5.4 nano,,False,15
+CA-0749,CA,749,Ambiguous,FN,GPT-5.4 nano,,False,11
+CA-0751,CA,751,Unambiguous,FP,Claude Sonnet 5;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;RichContext,False,1
+CA-0753,CA,753,Ambiguous,FN,GPT-5.4 nano,,False,13
+CA-0757,CA,757,Ambiguous,FN,GPT-5.4 nano;Phi-4-mini-instruct,SelfRefine,False,6
+CA-0760,CA,760,Ambiguous,FN,Llama-3-8B-Instruct,FewShot;SelfRefine,False,6
+PAA-0004,PAA,4,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B,CoT,False,5
+PAA-0011,PAA,11,Unambiguous,FP,Phi-4-mini-instruct,,False,11
+PAA-0025,PAA,25,Unambiguous,FP,Phi-4-mini-instruct,,False,15
+PAA-0036,PAA,36,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,RichContext,False,7
+PAA-0037,PAA,37,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,CoT;RichContext,False,3
+PAA-0068,PAA,68,Unambiguous,FP,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;SelfRefine,False,2
+PAA-0073,PAA,73,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;RichContext,False,1
+PAA-0074,PAA,74,Ambiguous,FN,Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,11
+PAA-0075,PAA,75,Ambiguous,FN,Claude Sonnet 5;Qwen3-8B,CoT;RichContext,False,5
+PAA-0081,PAA,81,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+PAA-0083,PAA,83,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,,False,6
+PAA-0093,PAA,93,Unambiguous,FP,Phi-4-mini-instruct,,False,8
+PAA-0097,PAA,97,Ambiguous,FN,Phi-4-mini-instruct,,False,8
+PAA-0111,PAA,111,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+PAA-0129,PAA,129,Ambiguous,FN,Phi-4-mini-instruct,CoT;RichContext,False,5
+PAA-0147,PAA,147,Ambiguous,FN,GPT-5.4 nano,,False,13
+PAA-0150,PAA,150,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,,False,8
+PAA-0160,PAA,160,Unambiguous,FP,Qwen3-8B,,False,9
+PAA-0170,PAA,170,Ambiguous,FN,GPT-5.4 nano,,False,11
+PAA-0171,PAA,171,Ambiguous,FN,,CoT,False,8
+PAA-0184,PAA,184,Unambiguous,FP,Qwen3-8B,,False,12
+PAA-0186,PAA,186,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,FewShot,False,6
+PAA-0187,PAA,187,Unambiguous,FP,Phi-4-mini-instruct,,False,14
+PAA-0188,PAA,188,Unambiguous,FP,Phi-4-mini-instruct,,False,9
+PAA-0195,PAA,195,Unambiguous,FP,Phi-4-mini-instruct,,False,8
+PAA-0200,PAA,200,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+PAA-0210,PAA,210,Unambiguous,FP,Qwen3-8B,,False,8
+PAA-0211,PAA,211,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,ZeroShot,False,5
+PAA-0251,PAA,251,Unambiguous,FP,Claude Sonnet 5,,False,18
+PAA-0256,PAA,256,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;RichContext,False,3
+PAA-0260,PAA,260,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+PAA-0278,PAA,278,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,,False,8
+PAA-0282,PAA,282,Unambiguous,FP,Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;CoT;RichContext,False,3
+PAA-0287,PAA,287,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,,False,11
+PAA-0292,PAA,292,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot,False,3
+PAA-0307,PAA,307,Unambiguous,FP,Claude Sonnet 5;Qwen3-8B,,False,6
+PAA-0310,PAA,310,Unambiguous,FP,Phi-4-mini-instruct,,False,15
+PAA-0311,PAA,311,Unambiguous,FP,Claude Sonnet 5,,False,16
+PAA-0312,PAA,312,Unambiguous,FP,Claude Sonnet 5,,False,14
+PAA-0338,PAA,338,Ambiguous,FN,Claude Sonnet 5;Llama-3-8B-Instruct;Qwen3-8B,SelfRefine;RichContext,False,4
+PAA-0356,PAA,356,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;RichContext,False,2
+PAA-0357,PAA,357,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,,False,10
+PAA-0365,PAA,365,Ambiguous,FN,Qwen3-8B,,False,17
+PAA-0376,PAA,376,Ambiguous,FN,Claude Sonnet 5,,False,13
+PAA-0380,PAA,380,Unambiguous,FP,Qwen3-8B,ZeroShot,False,6
+PAA-0405,PAA,405,Ambiguous,FN,Qwen3-8B,,False,13
+PAA-0409,PAA,409,Unambiguous,FP,Phi-4-mini-instruct,,False,17
+PAA-0410,PAA,410,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,ZeroShot;CoT;SelfRefine;RichContext,False,1
+PAA-0413,PAA,413,Unambiguous,FP,Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,CoT,False,6
+PAA-0414,PAA,414,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine;RichContext,False,1
+PAA-0415,PAA,415,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;RichContext,False,1
+PAA-0419,PAA,419,Unambiguous,FP,,ZeroShot,False,9
+PAA-0449,PAA,449,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+PAA-0452,PAA,452,Unambiguous,FP,Phi-4-mini-instruct,,False,9
+PAA-0462,PAA,462,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+PAA-0477,PAA,477,Unambiguous,FP,Claude Sonnet 5;Phi-4-mini-instruct,,False,10
+PAA-0478,PAA,478,Unambiguous,FP,Claude Sonnet 5;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot,False,3
+PAA-0480,PAA,480,Unambiguous,FP,Phi-4-mini-instruct,,False,16
+PAA-0498,PAA,498,Ambiguous,FN,GPT-5.4 nano,,False,7
+PAA-0502,PAA,502,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+PAA-0511,PAA,511,Ambiguous,FN,Claude Sonnet 5,,False,9
+PAA-0525,PAA,525,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B,CoT;RichContext,False,4
+PAA-0536,PAA,536,Ambiguous,FN,Claude Sonnet 5;Qwen3-8B,RichContext,False,6
+PAA-0571,PAA,571,Ambiguous,FN,Qwen3-8B,,False,13
+PAA-0576,PAA,576,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,ZeroShot,False,4
+PAA-0592,PAA,592,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,,False,9
+PAA-0596,PAA,596,Unambiguous,FP,Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;RichContext,False,2
+PAA-0615,PAA,615,Unambiguous,FP,Phi-4-mini-instruct,,False,14
+PAA-0625,PAA,625,Ambiguous,FN,Qwen3-8B;Phi-4-mini-instruct,,False,7
+PAA-0642,PAA,642,Ambiguous,FN,Llama-3-8B-Instruct,,False,11
+PAA-0648,PAA,648,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+PAA-0661,PAA,661,Ambiguous,FN,Claude Sonnet 5,,False,17
+PAA-0677,PAA,677,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot,False,3
+PAA-0679,PAA,679,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,FewShot,False,5
+PAA-0681,PAA,681,Ambiguous,FN,Claude Sonnet 5,,False,12
+PAA-0695,PAA,695,Ambiguous,FN,Qwen3-8B,,False,8
+PAA-0696,PAA,696,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,,False,8
+PAA-0702,PAA,702,Ambiguous,FN,Qwen3-8B,,False,14
+PAA-0708,PAA,708,Unambiguous,FP,Phi-4-mini-instruct,ZeroShot,False,8
+PAA-0736,PAA,736,Ambiguous,FN,Claude Sonnet 5,,False,18
+PAA-0756,PAA,756,Unambiguous,FP,Claude Sonnet 5;Qwen3-8B;Phi-4-mini-instruct,FewShot,False,4
+PAA-0770,PAA,770,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,,False,15
+PAA-0775,PAA,775,Ambiguous,FN,Phi-4-mini-instruct,RichContext,False,5
+PAA-0784,PAA,784,Unambiguous,FP,Phi-4-mini-instruct,,False,11
+PAA-0809,PAA,809,Ambiguous,FN,Claude Sonnet 5;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine;RichContext,False,1
+PAA-0810,PAA,810,Unambiguous,FP,Phi-4-mini-instruct,,False,16
+PAA-0815,PAA,815,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,FewShot;RichContext,False,6
+PAA-0853,PAA,853,Unambiguous,FP,Qwen3-8B,,False,12
+PAA-0864,PAA,864,Unambiguous,FP,Claude Sonnet 5,,False,8
+PAA-0868,PAA,868,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,ZeroShot;CoT;SelfRefine;RichContext,False,1
+PAA-0869,PAA,869,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+PAA-0871,PAA,871,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Phi-4-mini-instruct,SelfRefine,False,7
+PAA-0872,PAA,872,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+PAA-0874,PAA,874,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;RichContext,False,1
+PAA-0888,PAA,888,Ambiguous,FN,Qwen3-8B,CoT;RichContext,False,7
+PAA-0901,PAA,901,Ambiguous,FN,GPT-5.4 nano,,False,14
+PAA-0904,PAA,904,Ambiguous,FN,,CoT;RichContext,False,10
+PAA-0905,PAA,905,Unambiguous,FP,Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot,False,5
+PAA-0916,PAA,916,Ambiguous,FN,,CoT;RichContext,False,7
+PAA-0921,PAA,921,Ambiguous,FN,,RichContext,False,11
+PAA-0926,PAA,926,Ambiguous,FN,Llama-3-8B-Instruct,FewShot,False,8
+ReqEval-0001,ReqEval,1,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,6
+ReqEval-0005,ReqEval,5,Ambiguous,FN,Claude Sonnet 5;Qwen3-8B,,False,7
+ReqEval-0006,ReqEval,6,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,CoT;SelfRefine,False,5
+ReqEval-0009,ReqEval,9,Ambiguous,FN,GPT-5.4 nano,,False,10
+ReqEval-0010,ReqEval,10,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,,False,10
+ReqEval-0017,ReqEval,17,Ambiguous,FN,GPT-5.4 nano,CoT,False,11
+ReqEval-0018,ReqEval,18,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B,,False,7
+ReqEval-0019,ReqEval,19,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,SelfRefine,False,6
+ReqEval-0020,ReqEval,20,Ambiguous,FN,GPT-5.4 nano,,False,10
+ReqEval-0021,ReqEval,21,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;SelfRefine,False,2
+ReqEval-0022,ReqEval,22,Unambiguous,FP,Phi-4-mini-instruct,,False,19
+ReqEval-0024,ReqEval,24,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,SelfRefine,False,8
+ReqEval-0026,ReqEval,26,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,FewShot,False,5
+ReqEval-0027,ReqEval,27,Ambiguous,FN,GPT-5.4 nano;Phi-4-mini-instruct,,False,7
+ReqEval-0028,ReqEval,28,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,ZeroShot;FewShot;CoT;SelfRefine,False,1
+ReqEval-0029,ReqEval,29,Unambiguous,FP,Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;CoT,False,5
+ReqEval-0030,ReqEval,30,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,SelfRefine,False,6
+ReqEval-0032,ReqEval,32,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,,False,13
+ReqEval-0037,ReqEval,37,Ambiguous,FN,GPT-5.4 nano,,False,13
+ReqEval-0046,ReqEval,46,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,,False,9
+ReqEval-0047,ReqEval,47,Ambiguous,FN,GPT-5.4 nano,,False,15
+ReqEval-0048,ReqEval,48,Unambiguous,FP,Qwen3-8B,,False,15
+ReqEval-0050,ReqEval,50,Unambiguous,FP,Llama-3-8B-Instruct,,False,9
+ReqEval-0051,ReqEval,51,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,ZeroShot;FewShot;CoT;SelfRefine,False,1
+ReqEval-0052,ReqEval,52,Ambiguous,FN,Llama-3-8B-Instruct,SelfRefine,False,12
+ReqEval-0053,ReqEval,53,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B,,False,7
+ReqEval-0054,ReqEval,54,Ambiguous,FN,Claude Sonnet 5,,False,9
+ReqEval-0055,ReqEval,55,Ambiguous,FN,GPT-5.4 nano,,False,14
+ReqEval-0056,ReqEval,56,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,ZeroShot;CoT;SelfRefine,False,4
+ReqEval-0057,ReqEval,57,Ambiguous,FN,Llama-3-8B-Instruct,,False,6
+ReqEval-0058,ReqEval,58,Unambiguous,FP,Qwen3-8B,,False,14
+ReqEval-0061,ReqEval,61,Ambiguous,FN,GPT-5.4 nano,,False,12
+ReqEval-0062,ReqEval,62,Ambiguous,FN,GPT-5.4 nano,,False,13
+ReqEval-0063,ReqEval,63,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,SelfRefine,False,6
+ReqEval-0065,ReqEval,65,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano,ZeroShot;FewShot,False,5
+ReqEval-0066,ReqEval,66,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano,,False,11
+ReqEval-0069,ReqEval,69,Ambiguous,FN,GPT-5.4 nano,,False,11
+ReqEval-0070,ReqEval,70,Ambiguous,FN,,SelfRefine,False,12
+DAMIR-0002,DAMIR,2,Unambiguous,FP,,ZeroShot;FewShot;RichContext,False,7
+DAMIR-0008,DAMIR,8,Unambiguous,FP,Llama-3-8B-Instruct,ZeroShot;FewShot;CoT,False,5
+DAMIR-0013,DAMIR,13,Unambiguous,FP,Llama-3-8B-Instruct,RichContext,False,12
+DAMIR-0033,DAMIR,33,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,,False,9
+DAMIR-0071,DAMIR,71,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,FewShot,False,8
+DAMIR-0085,DAMIR,85,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct,,False,7
+DAMIR-0088,DAMIR,88,Unambiguous,FP,Claude Sonnet 5,ZeroShot,False,7
+DAMIR-0089,DAMIR,89,Ambiguous,FN,GPT-5.4 nano;Qwen3-8B,FewShot,False,8
+QuRE-0005,QuRE,5,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,FewShot;RichContext,False,3
+QuRE-0012,QuRE,12,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,SelfRefine;RichContext,False,3
+QuRE-0042,QuRE,42,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine;RichContext,False,1
+QuRE-0045,QuRE,45,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0057,QuRE,57,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano,SelfRefine;RichContext,False,7
+QuRE-0058,QuRE,58,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano,RichContext,False,9
+QuRE-0061,QuRE,61,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,5
+QuRE-0065,QuRE,65,Unambiguous,FP,Claude Sonnet 5,RichContext,False,13
+QuRE-0069,QuRE,69,Unambiguous,FP,Phi-4-mini-instruct,,False,19
+QuRE-0073,QuRE,73,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano,,False,12
+QuRE-0075,QuRE,75,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,FewShot;RichContext,False,3
+QuRE-0126,QuRE,126,Unambiguous,FP,Claude Sonnet 5;Llama-3-8B-Instruct,SelfRefine,False,6
+QuRE-0143,QuRE,143,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0149,QuRE,149,Unambiguous,FP,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT,False,2
+QuRE-0150,QuRE,150,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Phi-4-mini-instruct,ZeroShot;SelfRefine,False,4
+QuRE-0161,QuRE,161,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0183,QuRE,183,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0190,QuRE,190,Unambiguous,FP,Claude Sonnet 5;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,3
+QuRE-0221,QuRE,221,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0240,QuRE,240,Unambiguous,FP,Phi-4-mini-instruct,SelfRefine,False,9
+QuRE-0247,QuRE,247,Unambiguous,FP,Llama-3-8B-Instruct,,False,11
+QuRE-0251,QuRE,251,Unambiguous,FP,Phi-4-mini-instruct,CoT,False,11
+QuRE-0265,QuRE,265,Ambiguous,FN,Claude Sonnet 5;Llama-3-8B-Instruct,FewShot,False,8
+QuRE-0295,QuRE,295,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0308,QuRE,308,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,SelfRefine,False,4
+QuRE-0309,QuRE,309,Unambiguous,FP,Phi-4-mini-instruct,,False,11
+QuRE-0325,QuRE,325,Ambiguous,FN,Llama-3-8B-Instruct;Qwen3-8B,,False,9
+QuRE-0331,QuRE,331,Unambiguous,FP,Phi-4-mini-instruct,,False,9
+QuRE-0345,QuRE,345,Unambiguous,FP,Phi-4-mini-instruct,,False,17
+QuRE-0350,QuRE,350,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0364,QuRE,364,Unambiguous,FP,Claude Sonnet 5,,False,11
+QuRE-0374,QuRE,374,Unambiguous,FP,Phi-4-mini-instruct,,False,19
+QuRE-0381,QuRE,381,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,FewShot;CoT,False,4
+QuRE-0385,QuRE,385,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0391,QuRE,391,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0395,QuRE,395,Unambiguous,FP,Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,9
+QuRE-0396,QuRE,396,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0399,QuRE,399,Unambiguous,FP,Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot,False,5
+QuRE-0435,QuRE,435,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,2
+QuRE-0443,QuRE,443,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0446,QuRE,446,Unambiguous,FP,Phi-4-mini-instruct,,False,15
+QuRE-0455,QuRE,455,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,6
+QuRE-0485,QuRE,485,Unambiguous,FP,Llama-3-8B-Instruct,,False,9
+QuRE-0488,QuRE,488,Unambiguous,FP,Claude Sonnet 5;Phi-4-mini-instruct,,False,10
+QuRE-0521,QuRE,521,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,3
+QuRE-0534,QuRE,534,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,CoT;SelfRefine,False,4
+QuRE-0539,QuRE,539,Unambiguous,FP,Phi-4-mini-instruct,,False,10
+QuRE-0540,QuRE,540,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0544,QuRE,544,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,SelfRefine,False,6
+QuRE-0548,QuRE,548,Unambiguous,FP,Claude Sonnet 5;Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,7
+QuRE-0552,QuRE,552,Unambiguous,FP,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,,False,5
+QuRE-0555,QuRE,555,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0581,QuRE,581,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,,False,10
+QuRE-0585,QuRE,585,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B,ZeroShot;FewShot;CoT,False,2
+QuRE-0599,QuRE,599,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,FewShot,False,7
+QuRE-0603,QuRE,603,Unambiguous,FP,,ZeroShot;CoT;SelfRefine,False,8
+QuRE-0610,QuRE,610,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,3
+QuRE-0611,QuRE,611,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,CoT,False,7
+QuRE-0614,QuRE,614,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,,False,7
+QuRE-0617,QuRE,617,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,,False,11
+QuRE-0622,QuRE,622,Ambiguous,FN,Llama-3-8B-Instruct,,False,14
+QuRE-0627,QuRE,627,Unambiguous,FP,Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,7
+QuRE-0632,QuRE,632,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0636,QuRE,636,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0638,QuRE,638,Unambiguous,FP,Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,3
+QuRE-0640,QuRE,640,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,CoT;SelfRefine,False,4
+QuRE-0647,QuRE,647,Unambiguous,FP,GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine;RichContext,False,2
+QuRE-0665,QuRE,665,Ambiguous,FN,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B,FewShot;CoT;RichContext,False,2
+QuRE-0671,QuRE,671,Ambiguous,FN,GPT-5.4 nano;Llama-3-8B-Instruct,,False,10
+QuRE-0691,QuRE,691,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,2
+QuRE-0700,QuRE,700,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0703,QuRE,703,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0709,QuRE,709,Unambiguous,FP,GPT-5.4 nano,,False,15
+QuRE-0731,QuRE,731,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano,ZeroShot;SelfRefine,False,4
+QuRE-0733,QuRE,733,Unambiguous,FP,GPT-5.4 nano,,False,17
+QuRE-0744,QuRE,744,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;SelfRefine,False,3
+QuRE-0755,QuRE,755,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0757,QuRE,757,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0762,QuRE,762,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0783,QuRE,783,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,1
+QuRE-0784,QuRE,784,Unambiguous,FP,Claude Sonnet 5;Phi-4-mini-instruct,ZeroShot;SelfRefine,False,4
+QuRE-0787,QuRE,787,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0793,QuRE,793,Unambiguous,FP,Claude Sonnet 5,,False,14
+QuRE-0796,QuRE,796,Unambiguous,FP,Claude Sonnet 5,,False,13
+QuRE-0824,QuRE,824,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;SelfRefine;RichContext,False,1
+QuRE-0850,QuRE,850,Unambiguous,FP,Phi-4-mini-instruct,,False,15
+QuRE-0854,QuRE,854,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct,,False,11
+QuRE-0866,QuRE,866,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine,False,2
+QuRE-0869,QuRE,869,Unambiguous,FP,Llama-3-8B-Instruct;Phi-4-mini-instruct,,False,7
+QuRE-0875,QuRE,875,Unambiguous,FP,GPT-5.4 nano,,False,11
+QuRE-0888,QuRE,888,Unambiguous,FP,Phi-4-mini-instruct,,False,15
+QuRE-0895,QuRE,895,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0898,QuRE,898,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0907,QuRE,907,Unambiguous,FP,Phi-4-mini-instruct,,False,12
+QuRE-0909,QuRE,909,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,ZeroShot,False,6
+QuRE-0911,QuRE,911,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Qwen3-8B,,False,6
+QuRE-0917,QuRE,917,Unambiguous,FP,GPT-5.4 nano;Llama-3-8B-Instruct;Phi-4-mini-instruct,ZeroShot;CoT;SelfRefine,False,4
+QuRE-0920,QuRE,920,Unambiguous,FP,Claude Sonnet 5;GPT-5.4 nano;Llama-3-8B-Instruct;Qwen3-8B;Phi-4-mini-instruct,ZeroShot;FewShot;CoT;SelfRefine;RichContext,True,0
+QuRE-0955,QuRE,955,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,SelfRefine,False,6
+QuRE-0957,QuRE,957,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,ZeroShot;FewShot;CoT,False,4
+QuRE-0970,QuRE,970,Ambiguous,FN,Llama-3-8B-Instruct,,False,15
+QuRE-0989,QuRE,989,Unambiguous,FP,GPT-5.4 nano;Phi-4-mini-instruct,,False,14

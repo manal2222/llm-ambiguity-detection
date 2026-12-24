@@ -1,0 +1,48 @@
+% Fig. 3: error overlap (Jaccard) between strategies per dataset, LLM--requirement pairs pooled over five LLMs
+\definecolor{ensall}{HTML}{C2410C}\definecolor{ensout}{HTML}{FBBF24}
+\scriptsize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{CA}} \\
+ & ZS & FS & CoT & SR \\
+FS & \cellcolor{blue!35}.61 &  &  &  \\
+CoT & \cellcolor{blue!48}.77 & \cellcolor{blue!32}.58 &  &  \\
+SR & \cellcolor{blue!32}.58 & \cellcolor{blue!26}.51 & \cellcolor{blue!31}.56 &  \\
+RC & \cellcolor{blue!38}.65 & \cellcolor{blue!30}.55 & \cellcolor{blue!37}.63 & \cellcolor{blue!22}.46 \\
+\textit{PL ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{0.98cm}{1.9ex}}\llap{\makebox[0.98cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{45\%}}}}\textcolor{ensout}{\rule{1.22cm}{1.9ex}}\llap{\makebox[1.22cm]{\raisebox{.35ex}{\tiny 55\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{PAA}} \\
+ & ZS & FS & CoT & SR \\
+FS & \cellcolor{blue!36}.62 &  &  &  \\
+CoT & \cellcolor{blue!41}.68 & \cellcolor{blue!32}.58 &  &  \\
+SR & \cellcolor{blue!23}.47 & \cellcolor{blue!20}.44 & \cellcolor{blue!18}.41 &  \\
+RC & \cellcolor{blue!37}.63 & \cellcolor{blue!27}.52 & \cellcolor{blue!40}.67 & \cellcolor{blue!20}.44 \\
+\textit{PL ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{0.93cm}{1.9ex}}\llap{\makebox[0.93cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{42\%}}}}\textcolor{ensout}{\rule{1.27cm}{1.9ex}}\llap{\makebox[1.27cm]{\raisebox{.35ex}{\tiny 58\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{ReqEval}} \\
+ & ZS & FS & CoT & SR \\
+FS & \cellcolor{blue!36}.62 &  &  &  \\
+CoT & \cellcolor{blue!43}.71 & \cellcolor{blue!28}.53 &  &  \\
+SR & \cellcolor{blue!34}.60 & \cellcolor{blue!24}.48 & \cellcolor{blue!31}.57 &  \\
+RC & \cellcolor{blue!34}.60 & \cellcolor{blue!31}.56 & \cellcolor{blue!31}.57 & \cellcolor{blue!19}.42 \\
+\textit{PL ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{1.00cm}{1.9ex}}\llap{\makebox[1.00cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{45\%}}}}\textcolor{ensout}{\rule{1.20cm}{1.9ex}}\llap{\makebox[1.20cm]{\raisebox{.35ex}{\tiny 55\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{DAMIR}} \\
+ & ZS & FS & CoT & SR \\
+FS & \cellcolor{blue!33}.59 &  &  &  \\
+CoT & \cellcolor{blue!30}.55 & \cellcolor{blue!24}.48 &  &  \\
+SR & \cellcolor{blue!12}.34 & \cellcolor{blue!9}.31 & \cellcolor{blue!13}.35 &  \\
+RC & \cellcolor{blue!35}.61 & \cellcolor{blue!25}.49 & \cellcolor{blue!27}.52 & \cellcolor{blue!4}.25 \\
+\textit{PL ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{0.50cm}{1.9ex}}\llap{\makebox[0.50cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{23\%}}}}\textcolor{ensout}{\rule{1.70cm}{1.9ex}}\llap{\makebox[1.70cm]{\raisebox{.35ex}{\tiny 77\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{QuRE}} \\
+ & ZS & FS & CoT & SR \\
+FS & \cellcolor{blue!42}.70 &  &  &  \\
+CoT & \cellcolor{blue!57}.87 & \cellcolor{blue!40}.67 &  &  \\
+SR & \cellcolor{blue!58}.88 & \cellcolor{blue!39}.66 & \cellcolor{blue!51}.80 &  \\
+RC & \cellcolor{blue!39}.66 & \cellcolor{blue!35}.61 & \cellcolor{blue!37}.64 & \cellcolor{blue!36}.62 \\
+\textit{PL ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{1.29cm}{1.9ex}}\llap{\makebox[1.29cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{59\%}}}}\textcolor{ensout}{\rule{0.91cm}{1.9ex}}\llap{\makebox[0.91cm]{\raisebox{.35ex}{\tiny 41\%}}}} \\
+\end{tabular}

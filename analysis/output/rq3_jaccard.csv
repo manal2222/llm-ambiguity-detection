@@ -1,0 +1,101 @@
+between,within,a,b,jaccard
+strategies,CA,ZeroShot,FewShot,0.6114649681528662
+strategies,CA,ZeroShot,CoT,0.7728285077951003
+strategies,CA,ZeroShot,SelfRefine,0.5834970530451866
+strategies,CA,ZeroShot,RichContext,0.6541850220264317
+strategies,CA,FewShot,CoT,0.5786290322580645
+strategies,CA,FewShot,SelfRefine,0.5133587786259542
+strategies,CA,FewShot,RichContext,0.5471698113207547
+strategies,CA,CoT,SelfRefine,0.5630885122410546
+strategies,CA,CoT,RichContext,0.631578947368421
+strategies,CA,SelfRefine,RichContext,0.46455223880597013
+strategies,PAA,ZeroShot,FewShot,0.6160877513711152
+strategies,PAA,ZeroShot,CoT,0.6805293005671077
+strategies,PAA,ZeroShot,SelfRefine,0.46755407653910147
+strategies,PAA,ZeroShot,RichContext,0.6268115942028986
+strategies,PAA,FewShot,CoT,0.5771929824561404
+strategies,PAA,FewShot,SelfRefine,0.4410339256865913
+strategies,PAA,FewShot,RichContext,0.5183946488294314
+strategies,PAA,CoT,SelfRefine,0.4125984251968504
+strategies,PAA,CoT,RichContext,0.6721611721611722
+strategies,PAA,SelfRefine,RichContext,0.4449760765550239
+strategies,ReqEval,ZeroShot,FewShot,0.625
+strategies,ReqEval,ZeroShot,CoT,0.7087912087912088
+strategies,ReqEval,ZeroShot,SelfRefine,0.6
+strategies,ReqEval,ZeroShot,RichContext,0.6020942408376964
+strategies,ReqEval,FewShot,CoT,0.5252525252525253
+strategies,ReqEval,FewShot,SelfRefine,0.48372093023255813
+strategies,ReqEval,FewShot,RichContext,0.5631578947368421
+strategies,ReqEval,CoT,SelfRefine,0.5687203791469194
+strategies,ReqEval,CoT,RichContext,0.5685279187817259
+strategies,ReqEval,SelfRefine,RichContext,0.42358078602620086
+strategies,DAMIR,ZeroShot,FewShot,0.5909090909090909
+strategies,DAMIR,ZeroShot,CoT,0.5538461538461539
+strategies,DAMIR,ZeroShot,SelfRefine,0.3382352941176471
+strategies,DAMIR,ZeroShot,RichContext,0.609375
+strategies,DAMIR,FewShot,CoT,0.48484848484848486
+strategies,DAMIR,FewShot,SelfRefine,0.31343283582089554
+strategies,DAMIR,FewShot,RichContext,0.4925373134328358
+strategies,DAMIR,CoT,SelfRefine,0.3548387096774194
+strategies,DAMIR,CoT,RichContext,0.5238095238095238
+strategies,DAMIR,SelfRefine,RichContext,0.2463768115942029
+strategies,QuRE,ZeroShot,FewShot,0.7049808429118773
+strategies,QuRE,ZeroShot,CoT,0.8704061895551257
+strategies,QuRE,ZeroShot,SelfRefine,0.8752399232245681
+strategies,QuRE,ZeroShot,RichContext,0.6616541353383458
+strategies,QuRE,FewShot,CoT,0.6710526315789473
+strategies,QuRE,FewShot,SelfRefine,0.6556169429097606
+strategies,QuRE,FewShot,RichContext,0.6087824351297405
+strategies,QuRE,CoT,SelfRefine,0.8040665434380776
+strategies,QuRE,CoT,RichContext,0.6382189239332097
+strategies,QuRE,SelfRefine,RichContext,0.6206896551724138
+LLMs,CA,Claude Sonnet 5,GPT-5.4 nano,0.32767402376910015
+LLMs,CA,Claude Sonnet 5,Llama-3-8B-Instruct,0.30849220103986136
+LLMs,CA,Claude Sonnet 5,Qwen3-8B,0.36968576709796674
+LLMs,CA,Claude Sonnet 5,Phi-4-mini-instruct,0.3605313092979127
+LLMs,CA,GPT-5.4 nano,Llama-3-8B-Instruct,0.5640074211502782
+LLMs,CA,GPT-5.4 nano,Qwen3-8B,0.5671077504725898
+LLMs,CA,GPT-5.4 nano,Phi-4-mini-instruct,0.43493761140819964
+LLMs,CA,Llama-3-8B-Instruct,Qwen3-8B,0.56640625
+LLMs,CA,Llama-3-8B-Instruct,Phi-4-mini-instruct,0.4596622889305816
+LLMs,CA,Qwen3-8B,Phi-4-mini-instruct,0.48349514563106794
+LLMs,PAA,Claude Sonnet 5,GPT-5.4 nano,0.4431438127090301
+LLMs,PAA,Claude Sonnet 5,Llama-3-8B-Instruct,0.30500758725341426
+LLMs,PAA,Claude Sonnet 5,Qwen3-8B,0.40605095541401276
+LLMs,PAA,Claude Sonnet 5,Phi-4-mini-instruct,0.39486356340288925
+LLMs,PAA,GPT-5.4 nano,Llama-3-8B-Instruct,0.3755725190839695
+LLMs,PAA,GPT-5.4 nano,Qwen3-8B,0.49514563106796117
+LLMs,PAA,GPT-5.4 nano,Phi-4-mini-instruct,0.48936170212765956
+LLMs,PAA,Llama-3-8B-Instruct,Qwen3-8B,0.4736
+LLMs,PAA,Llama-3-8B-Instruct,Phi-4-mini-instruct,0.4083850931677019
+LLMs,PAA,Qwen3-8B,Phi-4-mini-instruct,0.5371900826446281
+LLMs,ReqEval,Claude Sonnet 5,GPT-5.4 nano,0.4470046082949309
+LLMs,ReqEval,Claude Sonnet 5,Llama-3-8B-Instruct,0.3242009132420091
+LLMs,ReqEval,Claude Sonnet 5,Qwen3-8B,0.35406698564593303
+LLMs,ReqEval,Claude Sonnet 5,Phi-4-mini-instruct,0.29357798165137616
+LLMs,ReqEval,GPT-5.4 nano,Llama-3-8B-Instruct,0.5377777777777778
+LLMs,ReqEval,GPT-5.4 nano,Qwen3-8B,0.4933920704845815
+LLMs,ReqEval,GPT-5.4 nano,Phi-4-mini-instruct,0.42616033755274263
+LLMs,ReqEval,Llama-3-8B-Instruct,Qwen3-8B,0.5365853658536586
+LLMs,ReqEval,Llama-3-8B-Instruct,Phi-4-mini-instruct,0.39555555555555555
+LLMs,ReqEval,Qwen3-8B,Phi-4-mini-instruct,0.47596153846153844
+LLMs,DAMIR,Claude Sonnet 5,GPT-5.4 nano,0.2835820895522388
+LLMs,DAMIR,Claude Sonnet 5,Llama-3-8B-Instruct,0.31343283582089554
+LLMs,DAMIR,Claude Sonnet 5,Qwen3-8B,0.36923076923076925
+LLMs,DAMIR,Claude Sonnet 5,Phi-4-mini-instruct,0.38333333333333336
+LLMs,DAMIR,GPT-5.4 nano,Llama-3-8B-Instruct,0.3972602739726027
+LLMs,DAMIR,GPT-5.4 nano,Qwen3-8B,0.410958904109589
+LLMs,DAMIR,GPT-5.4 nano,Phi-4-mini-instruct,0.4696969696969697
+LLMs,DAMIR,Llama-3-8B-Instruct,Qwen3-8B,0.5217391304347826
+LLMs,DAMIR,Llama-3-8B-Instruct,Phi-4-mini-instruct,0.3026315789473684
+LLMs,DAMIR,Qwen3-8B,Phi-4-mini-instruct,0.4925373134328358
+LLMs,QuRE,Claude Sonnet 5,GPT-5.4 nano,0.5973534971644613
+LLMs,QuRE,Claude Sonnet 5,Llama-3-8B-Instruct,0.48
+LLMs,QuRE,Claude Sonnet 5,Qwen3-8B,0.5320754716981132
+LLMs,QuRE,Claude Sonnet 5,Phi-4-mini-instruct,0.5205930807248764
+LLMs,QuRE,GPT-5.4 nano,Llama-3-8B-Instruct,0.5940246045694201
+LLMs,QuRE,GPT-5.4 nano,Qwen3-8B,0.6074600355239786
+LLMs,QuRE,GPT-5.4 nano,Phi-4-mini-instruct,0.6683087027914614
+LLMs,QuRE,Llama-3-8B-Instruct,Qwen3-8B,0.5579322638146168
+LLMs,QuRE,Llama-3-8B-Instruct,Phi-4-mini-instruct,0.5487421383647799
+LLMs,QuRE,Qwen3-8B,Phi-4-mini-instruct,0.5778491171749599

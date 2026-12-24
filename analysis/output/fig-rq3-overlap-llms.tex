@@ -1,0 +1,48 @@
+% Fig. 4: error overlap (Jaccard) between LLMs per dataset, strategy--requirement pairs pooled over five strategies
+\definecolor{ensall}{HTML}{C2410C}\definecolor{ensout}{HTML}{FBBF24}
+\scriptsize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{CA}} \\
+ & Cl & GPT & Ll & Qw \\
+GPT & \cellcolor{blue!11}.33 &  &  &  \\
+Ll & \cellcolor{blue!9}.31 & \cellcolor{blue!31}.56 &  &  \\
+Qw & \cellcolor{blue!14}.37 & \cellcolor{blue!31}.57 & \cellcolor{blue!31}.57 &  \\
+Phi & \cellcolor{blue!14}.36 & \cellcolor{blue!20}.43 & \cellcolor{blue!22}.46 & \cellcolor{blue!24}.48 \\
+\textit{ML ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{0.46cm}{1.9ex}}\llap{\makebox[0.46cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{21\%}}}}\textcolor{ensout}{\rule{1.74cm}{1.9ex}}\llap{\makebox[1.74cm]{\raisebox{.35ex}{\tiny 79\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{PAA}} \\
+ & Cl & GPT & Ll & Qw \\
+GPT & \cellcolor{blue!20}.44 &  &  &  \\
+Ll & \cellcolor{blue!9}.31 & \cellcolor{blue!15}.38 &  &  \\
+Qw & \cellcolor{blue!18}.41 & \cellcolor{blue!26}.50 & \cellcolor{blue!23}.47 &  \\
+Phi & \cellcolor{blue!16}.39 & \cellcolor{blue!25}.49 & \cellcolor{blue!18}.41 & \cellcolor{blue!29}.54 \\
+\textit{ML ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{0.54cm}{1.9ex}}\llap{\makebox[0.54cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{24\%}}}}\textcolor{ensout}{\rule{1.66cm}{1.9ex}}\llap{\makebox[1.66cm]{\raisebox{.35ex}{\tiny 76\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{ReqEval}} \\
+ & Cl & GPT & Ll & Qw \\
+GPT & \cellcolor{blue!21}.45 &  &  &  \\
+Ll & \cellcolor{blue!10}.32 & \cellcolor{blue!29}.54 &  &  \\
+Qw & \cellcolor{blue!13}.35 & \cellcolor{blue!25}.49 & \cellcolor{blue!29}.54 &  \\
+Phi & \cellcolor{blue!8}.29 & \cellcolor{blue!20}.43 & \cellcolor{blue!17}.40 & \cellcolor{blue!24}.48 \\
+\textit{ML ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{0.39cm}{1.9ex}}\llap{\makebox[0.39cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{18\%}}}}\textcolor{ensout}{\rule{1.82cm}{1.9ex}}\llap{\makebox[1.82cm]{\raisebox{.35ex}{\tiny 82\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{DAMIR}} \\
+ & Cl & GPT & Ll & Qw \\
+GPT & \cellcolor{blue!7}.28 &  &  &  \\
+Ll & \cellcolor{blue!9}.31 & \cellcolor{blue!17}.40 &  &  \\
+Qw & \cellcolor{blue!14}.37 & \cellcolor{blue!18}.41 & \cellcolor{blue!27}.52 &  \\
+Phi & \cellcolor{blue!15}.38 & \cellcolor{blue!23}.47 & \cellcolor{blue!8}.30 & \cellcolor{blue!25}.49 \\
+\textit{ML ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{0.54cm}{1.9ex}}\llap{\makebox[0.54cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{24\%}}}}\textcolor{ensout}{\rule{1.66cm}{1.9ex}}\llap{\makebox[1.66cm]{\raisebox{.35ex}{\tiny 76\%}}}} \\
+\end{tabular}\hfill
+\begin{tabular}{@{}lcccc@{}}
+\multicolumn{5}{c}{\textbf{QuRE}} \\
+ & Cl & GPT & Ll & Qw \\
+GPT & \cellcolor{blue!34}.60 &  &  &  \\
+Ll & \cellcolor{blue!24}.48 & \cellcolor{blue!33}.59 &  &  \\
+Qw & \cellcolor{blue!28}.53 & \cellcolor{blue!35}.61 & \cellcolor{blue!31}.56 &  \\
+Phi & \cellcolor{blue!27}.52 & \cellcolor{blue!40}.67 & \cellcolor{blue!30}.55 & \cellcolor{blue!32}.58 \\
+\textit{ML ens.} & \multicolumn{4}{@{}c@{}}{\rule{0pt}{2.8ex}\rlap{\textcolor{gray!60}{\rule[2.45ex]{2.2cm}{0.5pt}}}\textcolor{ensall}{\rule{1.05cm}{1.9ex}}\llap{\makebox[1.05cm]{\raisebox{.35ex}{\color{white}\tiny\textbf{48\%}}}}\textcolor{ensout}{\rule{1.15cm}{1.9ex}}\llap{\makebox[1.15cm]{\raisebox{.35ex}{\tiny 52\%}}}} \\
+\end{tabular}

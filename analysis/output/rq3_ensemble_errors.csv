@@ -1,0 +1,51 @@
+level,group,dataset,errors,all_wrong,outvoted
+prompt,Claude Sonnet 5,CA,63,21,42
+prompt,GPT-5.4 nano,CA,91,50,41
+prompt,Llama-3-8B-Instruct,CA,83,41,42
+prompt,Qwen3-8B,CA,83,31,52
+prompt,Phi-4-mini-instruct,CA,71,31,40
+model,ZeroShot,CA,77,11,66
+model,FewShot,CA,72,18,54
+model,CoT,CA,87,18,69
+model,SelfRefine,CA,88,22,66
+model,RichContext,CA,71,14,57
+prompt,Claude Sonnet 5,PAA,79,30,49
+prompt,GPT-5.4 nano,PAA,87,24,63
+prompt,Llama-3-8B-Instruct,PAA,87,20,67
+prompt,Qwen3-8B,PAA,94,51,43
+prompt,Phi-4-mini-instruct,PAA,88,58,30
+model,ZeroShot,PAA,86,25,61
+model,FewShot,PAA,92,20,72
+model,CoT,PAA,86,24,62
+model,SelfRefine,PAA,87,11,76
+model,RichContext,PAA,87,27,60
+prompt,Claude Sonnet 5,ReqEval,26,10,16
+prompt,GPT-5.4 nano,ReqEval,35,28,7
+prompt,Llama-3-8B-Instruct,ReqEval,33,15,18
+prompt,Qwen3-8B,ReqEval,31,12,19
+prompt,Phi-4-mini-instruct,ReqEval,29,5,24
+model,ZeroShot,ReqEval,31,6,25
+model,FewShot,ReqEval,26,5,21
+model,CoT,ReqEval,33,6,27
+model,SelfRefine,ReqEval,39,11,28
+model,RichContext,ReqEval,31,0,31
+prompt,Claude Sonnet 5,DAMIR,6,1,5
+prompt,GPT-5.4 nano,DAMIR,11,2,9
+prompt,Llama-3-8B-Instruct,DAMIR,10,5,5
+prompt,Qwen3-8B,DAMIR,13,3,10
+prompt,Phi-4-mini-instruct,DAMIR,8,0,8
+model,ZeroShot,DAMIR,9,3,6
+model,FewShot,DAMIR,10,4,6
+model,CoT,DAMIR,7,1,6
+model,SelfRefine,DAMIR,5,0,5
+model,RichContext,DAMIR,10,2,8
+prompt,Claude Sonnet 5,QuRE,73,49,24
+prompt,GPT-5.4 nano,QuRE,98,69,29
+prompt,Llama-3-8B-Instruct,QuRE,89,55,34
+prompt,Qwen3-8B,QuRE,97,27,70
+prompt,Phi-4-mini-instruct,QuRE,116,77,39
+model,ZeroShot,QuRE,95,47,48
+model,FewShot,QuRE,76,37,39
+model,CoT,QuRE,90,46,44
+model,SelfRefine,QuRE,97,51,46
+model,RichContext,QuRE,71,24,47
