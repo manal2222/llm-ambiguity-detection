@@ -53,7 +53,6 @@ Run the notebooks in `experiments/` in Google Colab with the keys `ANTHROPIC_API
 `OPENAI_API_KEY`, or `HF_TOKEN` as Colab secrets, and set the data and output paths in the
 settings cell. The qualitative analysis notebooks in `qualitative/notebooks/` (run in order 1-3) and the additional
 assignment notebook in `qualitative/additional_llm_assignment/` use `OPENAI_API_KEY`.
-use `OPENAI_API_KEY`.
 
 The original requirement texts are not included in this repository.
 
