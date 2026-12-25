@@ -6,7 +6,7 @@ Replication package for the paper.
 
 | Folder | Content |
 |---|---|
-| `data/` | Scripts that build the requirement-level datasets and splits; split IDs in `data/splits/` |
+| `data/` | Scripts that build the requirement-level datasets and splits; split IDs in `data/splits/`; dataset sizes in `data/dataset_sizes.md` |
 | `experiments/` | Notebooks used to query the models (5 LLMs x 5 prompting strategies) |
 | `results/` | Model predictions and explanations for the 629 test requirements |
 | `analysis/` | Scripts for RQ1-RQ3 and their outputs (`analysis/output/`) |
