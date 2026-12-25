@@ -1,5 +1,7 @@
 # Large Language Models for Ambiguity Detection in Software Requirements: An Empirical Study
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25620739.svg)](https://doi.org/10.5281/zenodo.25620739)
+
 Replication package for the paper.
 
 | Folder | Content |
@@ -59,3 +61,10 @@ The original requirement texts are not included in this repository.
 ## License
 
 MIT (see `LICENSE`). The license does not apply to the original datasets.
+
+
+## How to cite
+
+Paper: Alshehri, M.A.; Binkhonain, M. Large Language Models for Ambiguity Detection in Software Requirements: An Empirical Study. Submitted to *Applied Sciences* (MDPI), 2026.
+
+Replication package: Alshehri, M.A.; Binkhonain, M. Replication Package for "Large Language Models for Ambiguity Detection in Software Requirements: An Empirical Study". Zenodo, 2026. https://doi.org/10.5281/zenodo.25620739
