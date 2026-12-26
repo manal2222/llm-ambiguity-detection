@@ -1,9 +1,9 @@
-# Additional analysis: LLM-based category assignment (not reported in the paper)
+# Additional analysis: LLM-based category assignment
 
 In the paper, the two authors manually assigned the 18 requirements misclassified by all 25
 configurations to the six final error categories (Phase 2). As an additional analysis, an LLM
 (GPT-6.3 Astra) assigned all 349 analyzed requirements to the same six categories, one request
-per requirement. These results are not reported in the paper and are provided for completeness.
+per requirement.
 
 | File | Content |
 |---|---|
