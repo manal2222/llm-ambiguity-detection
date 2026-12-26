@@ -16,7 +16,7 @@ All prompts used in the paper, on one page.
 - [B2. Category generation](#b2-category-generation)
 - [B3. Category selection](#b3-category-selection)
 
-**Additional analysis (not reported in the paper)**
+**Additional analysis**
 - [B4. Category assignment](#b4-category-assignment)
 
 ## Ambiguity detection (RQ1, RQ2)
@@ -317,7 +317,7 @@ Provide your answers between the tags: <best_candidate>candidate id</best_candid
 Output
 ```
 
-## Additional analysis (not reported in the paper)
+## Additional analysis
 
 In the paper, the requirements were assigned to the final categories manually by the authors (Phase 2). As an additional analysis, an LLM (GPT-6.3 Astra) also assigned all 349 analyzed requirements to the six final categories with the prompt below, one request per requirement. Its notebook and outputs are in `qualitative/additional_llm_assignment/`.
 
