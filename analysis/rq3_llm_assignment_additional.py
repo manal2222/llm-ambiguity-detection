@@ -1,4 +1,4 @@
-# Additional analysis (not reported in the paper): distribution of the categories assigned by the
+# Additional analysis: distribution of the categories assigned by the
 # LLM to the 349 analyzed requirements, a generalization check on the test set (chi-squared test
 # with a permutation p-value, 10,000 permutations), and LLM-author agreement on the 18 requirements.
 # Usage: python3 rq3_llm_assignment_additional.py
