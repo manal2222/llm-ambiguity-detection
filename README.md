@@ -10,7 +10,7 @@ Replication package for the paper.
 | `experiments/` | Notebooks used to query the models (5 LLMs x 5 prompting strategies) |
 | `results/` | Model predictions and explanations for the 629 test requirements |
 | `analysis/` | Scripts for RQ1-RQ3 and their outputs (`analysis/output/`) |
-| `qualitative/` | Notebooks and outputs of the qualitative error analysis (RQ3); `qualitative/additional_llm_assignment/` holds an additional LLM-based category assignment that is not reported in the paper |
+| `qualitative/` | Notebooks and outputs of the qualitative error analysis (RQ3); `qualitative/additional_llm_assignment/` holds an additional LLM-based category assignment |
 | `prompts/` | Prompt templates of the five prompting strategies and of the qualitative analysis |
 | `models.md` | Model identifiers, revisions, and inference settings |
 
@@ -24,7 +24,7 @@ python3 rq2_ensembles.py
 python3 rq3_errors.py
 python3 rq3_overlap_figures.py   # Figures 3 and 4
 python3 rq3_categories.py
-python3 rq3_llm_assignment_additional.py   # additional analysis, not reported in the paper
+python3 rq3_llm_assignment_additional.py   # additional analysis
 ```
 
 ## Rebuild the datasets
